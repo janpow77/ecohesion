@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the version of the upstream software that you used."
+title: "ECOHESION – Open-source tools for EU funds auditing"
+authors:
+  - name: "ECOHESION contributors"
+type: software
+repository-code: "https://github.com/janpow77/ecohesion"
+url: "https://ecohesion.flowaudit.de/"

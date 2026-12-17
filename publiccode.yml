@@ -1,0 +1,26 @@
+publiccodeYmlVersion: "0"
+name: ECOHESION
+url: "https://github.com/janpow77/ecohesion.git"
+landingURL: "https://ecohesion.flowaudit.de/"
+platforms: [linux, windows, mac]
+categories: [data-analytics]
+developmentStatus: development
+softwareType: standalone/other
+description:
+  en:
+    shortDescription: Offline Python examples and an Auditcore catalogue for EU funds auditing.
+    longDescription: >
+      ECOHESION provides an independent set of reproducible examples for audit practitioners.
+      Use the offline Python notebook to allocate a fictional sample across strata.
+      The catalogue links to separately maintained Auditcore libraries, documentation
+      and signed release checksums. No real records are required. Do not upload
+      personal data or official information.
+legal:
+  license: MIT
+maintenance:
+  type: community
+  contacts:
+    - name: ECOHESION maintainers
+localisation:
+  localisationReady: false
+  availableLanguages: [en]
