@@ -26,3 +26,7 @@ The examples are illustrative. No live register, official record or personal acc
 Read the [sampling example](https://github.com/janpow77/auditcore/blob/v0.21.0/packages/auditcore_sampling/README.md), [quality rules](https://github.com/janpow77/auditcore/blob/v0.21.0/docs/quality/code-quality.md) and [security requirements](https://github.com/janpow77/auditcore/blob/v0.21.0/docs/auditcore_lastenheft.md#421-security-baseline-und-bsi-bezug). The project draws on BSI standards 200-2 and 200-3 and the IT-Grundschutz Compendium. This does not imply BSI certification.
 
 The catalogue links to upstream packages and their licences. It does not redistribute the libraries.
+
+## Contact
+
+For professional exchange on EU funds auditing, connect with [Jan Riener on LinkedIn](https://www.linkedin.com/in/jan-riener-audit).
